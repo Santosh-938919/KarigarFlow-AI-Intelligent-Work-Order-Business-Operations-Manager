@@ -2,6 +2,9 @@ import React from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Dashboard from "./pages/Dashboard";
+import WorkOrders from "./pages/WorkOrders";
+import Login from "./pages/Login";
+import AIAssistant from "./pages/AIAssistant";
 
 
 function Home() {
@@ -43,18 +46,11 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/dashboard" element={<Dashboard />} />
-        <Route
-          path="/orders"
-          element={<Placeholder title="Work Orders" />}
-        />
-        <Route
-          path="/ai"
-          element={<Placeholder title="AI Assistant" />}
-        />
-        <Route
-          path="/login"
-          element={<Placeholder title="Login" />}
-        />
+        <Route path="/orders" element={<WorkOrders />} />
+        <Route path="/ai" element={<AIAssistant />} />
+      
+        <Route path="/login" element={<Login />} />
+   
       </Routes>
     </BrowserRouter>
   );
