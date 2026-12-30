@@ -1,6 +1,8 @@
 import React from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
+import Dashboard from "./pages/Dashboard";
+
 
 function Home() {
   return (
@@ -40,10 +42,7 @@ function App() {
 
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route
-          path="/dashboard"
-          element={<Placeholder title="Dashboard" />}
-        />
+        <Route path="/dashboard" element={<Dashboard />} />
         <Route
           path="/orders"
           element={<Placeholder title="Work Orders" />}
